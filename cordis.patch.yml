@@ -1,0 +1,6 @@
+# Bundle layer used when this package is installed as a normal DSH bundle
+# (for example `dsh plugin --profile demo add ./dsh-token-usage`). The package
+# resolves by name, so the row needs no path.
+- insert:
+    - id: token-usage
+      name: dsh-token-usage

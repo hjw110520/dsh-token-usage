@@ -1,0 +1,38 @@
+{
+  "name": "dsh-token-usage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Token usage statistics for DeepSeek Harness: by day/week/month and by provider/model.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/fold.test.js && node test/summary.test.js && node test/zstd.test.js && node test/plugin.test.js && node test/client.test.js",
+    "verify": "node scripts/verify-real.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
