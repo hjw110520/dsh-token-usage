@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "description": "Token usage statistics for DeepSeek Harness: by day/week/month and by provider/model.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hjw110520/dsh-token-usage.git"
+  },
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -15,6 +20,7 @@
     "lib",
     "client.js",
     "cordis.patch.yml",
+    "LICENSE",
     "README.md"
   ],
   "scripts": {

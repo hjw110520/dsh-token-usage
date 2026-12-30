@@ -99,3 +99,7 @@ node scripts/verify-real.mjs           # 真实数据校验（2026-10 期望值�
 - **数字和 DSH 会话统计不一致**：DSH 的会话 `tokenUsage` 含分支继承历史；勾选页面上的「计入分支继承」即可对齐。
 - **缓存损坏**：删除 `<DSH_HOME>/cache/dsh-token-usage/` 后重启，插件会全量重建。
 - 插件只写自己的缓存文件，不修改会话日志；路由只监听 loopback。
+
+## 许可
+
+[MIT](LICENSE)
